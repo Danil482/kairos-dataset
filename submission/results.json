@@ -1,0 +1,80 @@
+{
+  "author": "Redkin Danil",
+  "split": "split_811.json",
+  "seed": 42,
+  "training_posts": 70566,
+  "training_authors": 3301,
+  "validation_posts": 409,
+  "test_posts": 409,
+  "selected_model": {
+    "members": [
+      "catboost_history_d8",
+      "minilm_history_catboost"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "parameters": {
+      "catboost_history_d8": {
+        "name": "catboost_history_d8",
+        "kind": "catboost",
+        "depth": 8
+      },
+      "minilm_history_catboost": {
+        "name": "minilm_history_catboost",
+        "kind": "embedding_catboost",
+        "depth": 6
+      }
+    },
+    "selected_on": "validation Macro-F1",
+    "validation": {
+      "macro_f1": 0.6614,
+      "qwk": 0.6672,
+      "accuracy": 0.6748
+    }
+  },
+  "test": {
+    "macro_f1": 0.6245,
+    "qwk": 0.6202,
+    "accuracy": 0.6357
+  },
+  "baseline_same_test": {
+    "macro_f1": 0.5212,
+    "qwk": 0.5267,
+    "accuracy": 0.533
+  },
+  "macro_f1_improvement": 0.10330841826650983,
+  "improvement_95_ci": [
+    0.05929148151335535,
+    0.14661012598558798
+  ],
+  "class_f1": {
+    "below": 0.5348837209302325,
+    "typical": 0.5988700564971752,
+    "above": 0.7397260273972602
+  },
+  "confusion_matrix": [
+    [
+      46,
+      12,
+      1
+    ],
+    [
+      61,
+      106,
+      48
+    ],
+    [
+      6,
+      21,
+      108
+    ]
+  ],
+  "legacy_baseline": {
+    "test_posts": 17623,
+    "macro_f1": 0.541,
+    "qwk": 0.4576,
+    "accuracy": 0.5465
+  }
+}
