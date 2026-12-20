@@ -23,6 +23,16 @@ reproduces the label, trains a baseline and scores predictions. The data is not
 here. Request it on the [dataset page](https://kairos-labs.ai/dataset/) and unpack
 it into `data/`.
 
+## Lab 1 — Redkin Danil
+
+[Report (PDF)](submission/Lab1_Report.pdf) · [Word](submission/Lab1_Report.docx) ·
+[Model comparison](submission/comparison.csv) · [Test predictions](submission/predictions_test.csv) ·
+[Reproduction commands](lab1/README.md)
+
+On the current official 409-post test set (`split_811.json`), the final ensemble
+achieved **0.6245 Macro-F1**, compared with **0.5212** for the original baseline on
+the same posts. The published 0.5410 baseline below refers to the legacy 80/20 split.
+
 ## The task
 
 An example first. Author A usually gets about 20 reactions on a post; a post with 80

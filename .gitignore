@@ -2,6 +2,7 @@
 data/*
 !data/.gitkeep
 
+# Generated experiment outputs; final deliverables live in submission/.
 results/
 __pycache__/
 *.pyc

@@ -1,0 +1,24 @@
+protocol,split,n_posts,model,macro_f1,qwk,accuracy,members,weights
+official_8_1_1,val,409,ensemble_2,0.6614,0.6672,0.6748,catboost_history_d8 + minilm_history_catboost,"[0.5, 0.5]"
+official_8_1_1,val,409,ensemble_1,0.6559,0.6612,0.6699,catboost_history_d8 + minilm_history_catboost,"[0.25, 0.75]"
+official_8_1_1,val,409,ensemble_8,0.6557,0.6604,0.6699,minilm_history_catboost + hgb_history_300,"[0.5, 0.5]"
+official_8_1_1,val,409,ensemble_9,0.6517,0.6586,0.6675,minilm_history_catboost + hgb_history_300,"[0.75, 0.25]"
+official_8_1_1,val,409,ensemble_3,0.6499,0.6539,0.6626,catboost_history_d8 + minilm_history_catboost,"[0.75, 0.25]"
+official_8_1_1,val,409,ensemble_equal_top3,0.6474,0.6551,0.6626,catboost_history_d8 + minilm_history_catboost + hgb_history_300,"[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]"
+official_8_1_1,val,409,catboost_history_d8,0.6451,0.6334,0.6601,catboost_history_d8,[1.0]
+official_8_1_1,val,409,minilm_history_catboost,0.6412,0.6469,0.6553,minilm_history_catboost,[1.0]
+official_8_1_1,val,409,ensemble_6,0.6409,0.6312,0.6577,catboost_history_d8 + hgb_history_300,"[0.75, 0.25]"
+official_8_1_1,val,409,ensemble_7,0.6345,0.6423,0.6479,minilm_history_catboost + hgb_history_300,"[0.25, 0.75]"
+official_8_1_1,val,409,ensemble_5,0.6297,0.6265,0.643,catboost_history_d8 + hgb_history_300,"[0.5, 0.5]"
+official_8_1_1,val,409,ensemble_4,0.6294,0.6271,0.643,catboost_history_d8 + hgb_history_300,"[0.25, 0.75]"
+official_8_1_1,val,409,hgb_history_600,0.6205,0.6205,0.6333,hgb_history_600,[1.0]
+official_8_1_1,val,409,hgb_history_300,0.6205,0.6205,0.6333,hgb_history_300,[1.0]
+official_8_1_1,val,409,catboost_history_d6,0.6169,0.6327,0.6308,catboost_history_d6,[1.0]
+official_8_1_1,val,409,tfidf_metadata,0.6001,0.6079,0.6137,tfidf_metadata,[1.0]
+official_8_1_1,val,409,baseline,0.5582,0.5773,0.5672,baseline,[1.0]
+official_8_1_1,val,409,tfidf_C03,0.5145,0.3949,0.5428,tfidf_C03,[1.0]
+official_8_1_1,val,409,tfidf_C1,0.5125,0.3969,0.5379,tfidf_C1,[1.0]
+official_8_1_1,val,409,minilm_logistic,0.4702,0.3809,0.489,minilm_logistic,[1.0]
+official_8_1_1,test,409,baseline,0.5212,0.5267,0.533,,
+official_8_1_1,test,409,ensemble_2,0.6245,0.6202,0.6357,,
+legacy_80_20_reference,test,17623,baseline,0.541,0.4576,0.5465,,
